@@ -6,7 +6,7 @@ db = []
 
 @app.get("/")
 def home():
-    return {"mensaje": "API funcionando"}
+    return {"mensaje": "API funcionando v2"}
 
 @app.get("/items")
 def obtener_items():

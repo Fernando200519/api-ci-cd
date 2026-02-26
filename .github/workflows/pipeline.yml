@@ -35,7 +35,7 @@ jobs:
           password: ${{ secrets.DOCKER_PASS }}
 
       - name: Build imagen
-        run: docker build -t tuusuario/api-demo .
+        run: docker build -t ${{ secrets.DOCKER_USER }}/api-demo .
 
       - name: Push imagen
-        run: docker push tuusuario/api-demo
+        run: docker push ${{ secrets.DOCKER_USER }}/api-demo
